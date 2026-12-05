@@ -1,0 +1,7 @@
+build/
+obj_dir/
+*.elf
+*.bin
+*.hex
+*.vcd
+.DS_Store
