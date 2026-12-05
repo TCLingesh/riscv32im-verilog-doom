@@ -1,0 +1,3 @@
+*.v linguist-detectable=true
+*.sv linguist-detectable=true
+*.c linguist-detectable=false
