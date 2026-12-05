@@ -6,8 +6,8 @@ module datamem (
     output reg frame_ready,
     output reg [31:0] rdata
 );
-    reg [31:0] ram [0:4194303];
-    reg [31:0] fb  [0:63999];
+    reg [31:0] ram [0:4194303] /* verilator public */;
+    reg [31:0] fb  [0:63999] /* verilator public */;
 
     wire [21:0] waddr;
     wire [15:0] fb_addr;
