@@ -1,4 +1,4 @@
-# DOOM on a Custom RV32IM RISC-V Processor
+# DOOM Game on a Custom RV32IM RISC-V Processor
 
 [![ISA](https://img.shields.io/badge/ISA-RV32IM-blue.svg)](#processor-architecture)
 [![HDL](https://img.shields.io/badge/HDL-Verilog-green.svg)](#hardware-modules-rtl)
